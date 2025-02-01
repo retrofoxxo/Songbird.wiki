@@ -23,3 +23,8 @@
 ```
 [{"id":"12345", "name":"Retrofoxxo", "like_count": 1, "comment_count": 1, "upload_count": 1, "last_name":"test", "facebook_id":"122102047148149148"}]
 ```
+/updates/(ID)/comments
+--
+```
+{"id": 12345637, "user": {"id": 12345, "facebook_id": "122102047148149148", "name": "Retrofoxxo", "last_name": "test"}, "comment": "Post comments test"}
+```
