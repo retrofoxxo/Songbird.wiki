@@ -63,3 +63,8 @@
 ```
 {"url":"/upload", "artist_id":12345, "data":{"id":12345}, "status":"ok"}
 ```
+/users/(ID or Guest)/artists/(ID)/similar
+--
+```
+[{"id":"12345", "artist_name":"Retrofoxxo", "collected": 1, "image": {"url": "/test.png", "status": "completed"}}]
+```
